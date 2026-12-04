@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "app": {
-    "versionCode": 26120414,
-    "versionName": "no_commit.12041249",
+    "versionCode": 26120416,
+    "versionName": "no_commit.12041407",
     "apkUrl": "https://raw.githubusercontent.com/NiceTimeJob/NeriPlayer-SkyScreen/main/NeriPlayer-SkyScreen.apk",
-    "sha256": "04dc868f4e5f92609c3cf95e6e62cc0aeeffeea82891261325c81176fb145448",
-    "sizeBytes": 53167822,
-    "releaseNotes": "在线更新实测版本；功能不变"
+    "sha256": "e0033967d203fe20ef3d1f32435a61641e97b5f8a1a2db18bf53e013ee8c31a5",
+    "sizeBytes": 53169310,
+    "releaseNotes": "手动云端更新测试；保留星空屏开关修复，其他功能不变"
   },
   "firmware": {
     "versionCode": 657408,
