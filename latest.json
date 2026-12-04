@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "app": {
-    "versionCode": 26120418,
-    "versionName": "no_commit.12041416",
+    "versionCode": 26120419,
+    "versionName": "no_commit.12041432",
     "apkUrl": "https://raw.githubusercontent.com/NiceTimeJob/NeriPlayer-SkyScreen/main/NeriPlayer-SkyScreen.apk",
-    "sha256": "cdb0110f7d7b2467f4e73cefc4cc4b76577a3d3b4b0e247e9e37914dd150db0d",
-    "sizeBytes": 53169386,
-    "releaseNotes": "修复Vivo在线安装确认兼容问题；保留星空屏开关修复"
+    "sha256": "5a2e89bad476f8eee021a346b76f457f48517b0265f8e157a27ecb74a19e2421",
+    "sizeBytes": 53162482,
+    "releaseNotes": "App与616更新界面分离；App使用明确按钮；616仅在线更新"
   },
   "firmware": {
-    "versionCode": 657408,
-    "version": "0.10.8",
-    "packageUrl": "https://raw.githubusercontent.com/NiceTimeJob/NeriPlayer-SkyScreen/main/neri_0.10.8.nlyota",
-    "sha256": "e004c582863dd8535f29200af3f7eae8da0bc6fa3043a6c8e408e0f530398f68",
+    "versionCode": 657664,
+    "version": "0.10.9",
+    "packageUrl": "https://raw.githubusercontent.com/NiceTimeJob/NeriPlayer-SkyScreen/main/neri_0.10.9.nlyota",
+    "sha256": "6261bf844497e1c38cf985c9ab5c45893b374f57c11e22cf3065223d50d80a61",
     "sizeBytes": 424032,
     "layout": "LCTECH4M_V2",
     "securityEpoch": 1
